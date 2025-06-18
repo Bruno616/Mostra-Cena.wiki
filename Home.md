@@ -1,1 +1,1 @@
-Na Wiki a seguir trabalharmos em cima da cena 1 do jogo da mostra cultural, cena inspirada pelo filme Bacurau.
+Na Wiki a seguir trabalharmos em cima das cenas 1 e 2 do jogo da mostra cultural, cenas inspiradas nos filmes "Bacurau" e "Shrek Terceiro".
