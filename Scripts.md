@@ -1,21 +1,23 @@
-Movimentar:
-Responsavel pela movimentação do jogador, além da camera que segue o cursor do mouse, simulando uma visão em primeira pessoa na camera que está atrelada ao personagem principal.
+Movimentar: Responsável pela movimentação do jogador, além de controlar a câmera que segue o cursor do mouse, simulando uma visão em primeira pessoa.
 
-Raycast:
-O Raycast funciona como a única arma do jogo,o "tiro" parte da camera do player,ao acertar um prefab com a tag "Enemy" ele é destruido, simulando um disparo, porem sem projetil.
+Raycast: Funciona como a arma do jogo. O “tiro” parte da câmera do jogador e, ao acertar um prefab com a tag Enemy, ele é destruído, simulando um disparo sem projetil físico.
 
-Mira: Um complementodo do Raycast, basicamente desenha uma mira no centro da tela.
+Mira: Complemento do Raycast, desenha uma mira no centro da tela para orientar os disparos.
 
-Inimigo: Faz o inimigo andar para a frente.
+Inimigo: Faz o inimigo andar para frente continuamente.
 
-Barreira:  Toda vez que um inimigo colodir com a barreira, ele será destruido.
+Barreira: Toda vez que um inimigo colidir com a barreira, ele será destruído.
 
-GameMenager: Atualiza a vida do jogador, coordena a transição de cenas em vitorias e derrotas.
+GameManager: Atualiza a vida do jogador e coordena a transição entre cenas em situações de vitória ou derrota.
 
-Menu: Troca de cena após o click de botão
+Menu: Troca de cena quando um botão é clicado.
 
-Timer: Faz uma contagem regressiva a partir de um tempo definido, ao chegar ao zero leva para uma outra cena.
+Timer: Faz uma contagem regressiva a partir de um tempo definido e, ao chegar a zero, leva para outra cena.
 
-Spawner: Gerador de inimigos, clones de um prefab, possivel de alterar velocidade e velocidade de spawn.
+Spawner: Gera inimigos a partir de um prefab, permitindo configurar tanto a velocidade de movimento quanto a frequência de spawn.
+
+TimerBoss: Faz o Boss nascer após um período de tempo definido, que pode ser ajustado.
+
+Boss: Faz o Boss andar para frente e perder vida quando atingido por Raycast.
 
 
