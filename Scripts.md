@@ -10,6 +10,12 @@ Inimigo: Faz o inimigo andar para a frente.
 
 Barreira:  Toda vez que um inimigo colodir com a barreira, ele será destruido.
 
-GameMenager
+GameMenager: Atualiza a vida do jogador, coordena a transição de cenas em vitorias e derrotas.
+
+Menu: Troca de cena após o click de botão
+
+Timer: Faz uma contagem regressiva a partir de um tempo definido, ao chegar ao zero leva para uma outra cena.
+
+Spawner: Gerador de inimigos, clones de um prefab, possivel de alterar velocidade e velocidade de spawn.
 
 
