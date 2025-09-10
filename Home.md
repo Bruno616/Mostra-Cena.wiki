@@ -8,4 +8,4 @@ O projeto mistura jogabilidade e inspiração dos filmes, com cada cena trazendo
 - Tropa de Elite  
 - Harry Potter e as Relíquias da Morte – Parte 2
 
-Nesta wiki trabalharemos especificamente com as **cenas 1 e 2** do jogo, que fazem parte da Mostra Cultural.
+Nesta wiki trabalharemos com as cenas do jogo, que fazem parte da Mostra Cultural.
